@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Watch Blue Edition - Integrity DigiTech</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- CSS DASAR & RESET --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f0f9ff;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- 1. TOP HEADER POJOK KANAN (YANG TADI HILANG) --- */
+        .top-header-melani {
+            background-color: transparent;
+            padding: 12px 0;
+            width: 100%;
+        }
+
+        .container-top {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .top-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .top-item {
+            text-decoration: none;
+            color: #4b5563;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .top-item:hover { color: #0ea5e9; }
+        .top-icon { width: 16px; height: 16px; opacity: 0.7; }
+
+        .cart-btn-melani {
+            background-color: #0ea5e9;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon-cart-white { width: 16px; filter: brightness(0) invert(1); }
+        .badge-count {
+            background: white;
+            color: #0ea5e9;
+            font-size: 11px;
+            padding: 2px 7px;
+            border-radius: 50%;
+        }
+
+        /* --- 2. MAIN NAVBAR --- */
+        header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 24px;
+            font-weight: 900;
+            text-decoration: none;
+            color: #1a1a1a;
+        }
+
+        .logo span { color: #0ea5e9; font-weight: 300; }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            margin: 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #4b5563;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: #0ea5e9; }
+
+        /* --- 3. KONTEN GRID PRODUK --- */
+        .detail-container { padding: 40px 0; }
+        
+        /* TOMBOL KEMBALI KAPSUL ELEGAN */
+        .back-btn-melani {
+            display: inline-flex !important;
+            align-items: center;
+            text-decoration: none !important;
+            background-color: #ffffff !important;
+            color: #0ea5e9 !important;
+            padding: 10px 24px !important;
+            border-radius: 50px !important;
+            font-weight: bold !important;
+            font-size: 14px !important;
+            border: 1.5px solid #0ea5e9 !important;
+            margin-bottom: 30px !important;
+            width: auto !important;
+            transition: 0.3s;
+        }
+
+        .back-btn-melani:hover {
+            background-color: #0ea5e9 !important;
+            color: #ffffff !important;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            transition: 0.3s;
+        }
+
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .product-card img { width: 100%; height: 160px; object-fit: contain; margin-bottom: 15px; }
+
+        /* Tabel Spek */
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 12px;
+            text-align: left;
+        }
+        .spec-table td {
+            padding: 6px;
+            border-bottom: 1px solid #f1f5f9;
+            color: #555;
+        }
+        .spec-label { font-weight: bold; width: 80px; color: #0ea5e9; }
+
+        .price { font-size: 1.1rem; font-weight: 800; color: #1e293b; margin: 15px 0; }
+
+        /* Tombol Beli Hitam Elegan */
+        .buy-now {
+            background-color: #1e293b !important;
+            color: white !important;
+            width: 100% !important;
+            padding: 12px 0 !important;
+            border-radius: 25px !important;
+            border: none !important;
+            font-weight: bold !important;
+            cursor: pointer !important;
+            display: block !important;
+        }
+
+        .buy-now:hover { background-color: #0ea5e9 !important; }
+
+        /* --- 4. FOOTER --- */
+        footer {
+            background-color: #1e293b;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .copyright { font-size: 13px; color: #64748b; margin-top: 10px; }
+
+        @media (max-width: 1024px) { .category-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .category-grid { grid-template-columns: repeat(1, 1fr); } }
+    </style>
+</head>
+<body>
+
+    <div class="top-header-melani">
+        <div class="container-top">
+            <div class="top-links">
+                <a href="support.html" class="top-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/561/561115.png" class="top-icon"> Bantuan
+                </a>
+                <a href="profile.html" class="top-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" class="top-icon"> Profil Saya
+                </a>
+                <a href="cart.html" class="cart-btn-melani">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" class="icon-cart-white"> Keranjang <span class="badge-count">(9)</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-main">
+            <div class="logo">
+                <a href="index.html">INTEGRITY <span>DIGITECH</span></a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Store</a></li>
+                    <li><a href="smartphone.html">Smartphone</a></li>
+                    <li><a href="laptop.html">Laptop</a></li>
+                    <li><a href="watch.html" style="color: #0ea5e9;">Watch</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container detail-container">
+        <a href="index.html" class="back-btn-melani">← Kembali ke Store</a>
+        
+        <h2 style="border-left: 5px solid #0ea5e9; padding-left: 15px;">Watch Blue Collection</h2>
+        
+        <div class="category-grid">
+            <div class="product-card">
+                <img src="w1.jpg" alt="Apple Watch SE">
+                <h3>Apple Watch SE Blue</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Storm Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>Retina LTPO OLED</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Deteksi Tabrakan, Musik</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 18 Jam</td></tr>
+                </table>
+                <p class="price">Rp 3.499.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w2.jpg" alt="Galaxy Watch FE">
+                <h3>Galaxy Watch FE</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Marine Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>Super AMOLED</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Sleep Tracking, Sport</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 30 Jam</td></tr>
+                </table>
+                <p class="price">Rp 2.199.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w3.jpg" alt="Huawei Band 9">
+                <h3>Huawei Band 9 Sport</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Electric Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>1.47" AMOLED</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>TruSleep 4.0, Tipis</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 14 Hari</td></tr>
+                </table>
+                <p class="price">Rp 599.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w4.jpg" alt="Amazfit Bip 5">
+                <h3>Amazfit Bip 5 Unity</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Pastel Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>1.91" Ultra Large</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Bluetooth Call, GPS</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 11 Hari</td></tr>
+                </table>
+                <p class="price">Rp 899.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w5.jpg" alt="Redmi Watch 4">
+                <h3>Redmi Watch 4 Blue</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Sky Blue Strap</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>1.97" AMOLED 60Hz</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Panggilan Suara, SpO2</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 20 Hari</td></tr>
+                </table>
+                <p class="price">Rp 1.199.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w6.jpg" alt="Xiaomi Watch S3">
+                <h3>Xiaomi Watch S3</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Ocean Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>1.43" AMOLED Display</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Bezel Bisa Dilepas</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 15 Hari</td></tr>
+                </table>
+                <p class="price">Rp 1.799.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w7.jpg" alt="Honor Choice Watch">
+                <h3>Honor Choice Watch</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Zen Blue</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>1.95" AMOLED</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>5ATM Water Resistant</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 12 Hari</td></tr>
+                </table>
+                <p class="price">Rp 749.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="w8.jpg" alt="Fitbit Charge 6">
+                <h3>Fitbit Charge 6</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Ocean Blue Gold</td></tr>
+                    <tr><td class="spec-label">Layar</td><td>AMOLED Display</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Google Maps, Heart Rate</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 7 Hari</td></tr>
+                </table>
+                <p class="price">Rp 2.399.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Integrity DigiTech - Melani (24220085)</p>
+            <div class="copyright">Sistem Informasi - Universitas Royal Kisaran</div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Headphones Blue Edition - Integrity DigiTech</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- CSS DASAR & RESET --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f0f9ff;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- 1. TOP HEADER POJOK KANAN --- */
+        .top-header-melani {
+            background-color: transparent;
+            padding: 12px 0;
+            width: 100%;
+        }
+
+        .container-top {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .top-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .top-item {
+            text-decoration: none;
+            color: #4b5563;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.3s;
+        }
+
+        .top-item:hover { color: #0ea5e9; }
+        .top-icon { width: 16px; height: 16px; opacity: 0.7; }
+
+        .cart-btn-melani {
+            background-color: #0ea5e9;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .icon-cart-white { width: 16px; filter: brightness(0) invert(1); }
+        .badge-count {
+            background: white;
+            color: #0ea5e9;
+            font-size: 11px;
+            padding: 2px 7px;
+            border-radius: 50%;
+        }
+
+        /* --- 2. MAIN NAVBAR --- */
+        header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 24px;
+            font-weight: 900;
+            text-decoration: none;
+            color: #1a1a1a;
+        }
+
+        .logo span { color: #0ea5e9; font-weight: 300; }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+            margin: 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #4b5563;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: #0ea5e9; }
+
+        /* --- 3. KONTEN GRID PRODUK --- */
+        .detail-container { padding: 40px 0; }
+        
+        /* TOMBOL KEMBALI KAPSUL ELEGAN */
+        .back-btn-melani {
+            display: inline-flex !important;
+            align-items: center;
+            text-decoration: none !important;
+            background-color: #ffffff !important;
+            color: #0ea5e9 !important;
+            padding: 10px 24px !important;
+            border-radius: 50px !important;
+            font-weight: bold !important;
+            font-size: 14px !important;
+            border: 1.5px solid #0ea5e9 !important;
+            margin-bottom: 30px !important;
+            width: auto !important;
+            transition: 0.3s;
+        }
+
+        .back-btn-melani:hover {
+            background-color: #0ea5e9 !important;
+            color: #ffffff !important;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            transition: 0.3s;
+        }
+
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .product-card img { width: 100%; height: 160px; object-fit: contain; margin-bottom: 15px; }
+
+        /* Tabel Spek */
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 12px;
+            text-align: left;
+        }
+        .spec-table td {
+            padding: 6px;
+            border-bottom: 1px solid #f1f5f9;
+            color: #555;
+        }
+        .spec-label { font-weight: bold; width: 85px; color: #0ea5e9; }
+
+        .price { font-size: 1.1rem; font-weight: 800; color: #1e293b; margin: 15px 0; }
+
+        /* Tombol Beli Hitam Elegan */
+        .buy-now {
+            background-color: #1e293b !important;
+            color: white !important;
+            width: 100% !important;
+            padding: 12px 0 !important;
+            border-radius: 25px !important;
+            border: none !important;
+            font-weight: bold !important;
+            cursor: pointer !important;
+            display: block !important;
+        }
+
+        .buy-now:hover { background-color: #0ea5e9 !important; }
+
+        /* --- 4. FOOTER --- */
+        footer {
+            background-color: #1e293b;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .copyright { font-size: 13px; color: #64748b; margin-top: 10px; }
+
+        @media (max-width: 1024px) { .category-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .category-grid { grid-template-columns: repeat(1, 1fr); } }
+    </style>
+</head>
+<body>
+
+    <div class="top-header-melani">
+        <div class="container-top">
+            <div class="top-links">
+                <a href="support.html" class="top-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/561/561115.png" class="top-icon"> Bantuan
+                </a>
+                <a href="profile.html" class="top-item">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png" class="top-icon"> Profil Saya
+                </a>
+                <a href="cart.html" class="cart-btn-melani">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" class="icon-cart-white"> Keranjang <span class="badge-count">(9)</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container header-main">
+            <div class="logo">
+                <a href="index.html">INTEGRITY <span>DIGITECH</span></a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Store</a></li>
+                    <li><a href="smartphone.html">Smartphone</a></li>
+                    <li><a href="laptop.html">Laptop</a></li>
+                    <li><a href="watch.html">Watch</a></li>
+                    <li><a href="headphones.html" style="color: #0ea5e9;">Headphones</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container detail-container">
+        <a href="index.html" class="back-btn-melani">← Kembali ke Store</a>
+        
+        <h2 style="border-left: 5px solid #0ea5e9; padding-left: 15px;">Headphones Blue Collection</h2>
+        
+        <div class="category-grid">
+            <div class="product-card">
+                <img src="h1.jpg" alt="Sony WH-CH520">
+                <h3>Sony WH-CH520 Blue</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Navy Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>On-Ear Wireless</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>DSEE, EQ Custom</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 50 Jam</td></tr>
+                </table>
+                <p class="price">Rp 749.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h2.jpg" alt="JBL Tune 520BT">
+                <h3>JBL Tune 520BT Blue</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Deep Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>On-Ear Wireless</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>JBL Pure Bass Sound</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 57 Jam</td></tr>
+                </table>
+                <p class="price">Rp 699.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h3.jpg" alt="Anker Soundcore Q20i">
+                <h3>Anker Soundcore Q20i</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Dark Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>Over-Ear ANC</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Hybrid ANC, Hi-Res</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 40 Jam</td></tr>
+                </table>
+                <p class="price">Rp 529.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h4.jpg" alt="Baseus Bowie H1i">
+                <h3>Baseus Bowie H1i</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Stellar Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>Over-Ear Wireless</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>3D Audio, -38dB ANC</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 100 Jam</td></tr>
+                </table>
+                <p class="price">Rp 419.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h5.jpg" alt="Edifier W820NB">
+                <h3>Edifier W820NB Plus</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Blue Grey</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>Over-Ear ANC</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>LDAC, Hi-Res Audio</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 49 Jam</td></tr>
+                </table>
+                <p class="price">Rp 849.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h6.jpg" alt="Rockspace O3">
+                <h3>Rockspace O3 Open-Ear</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Sky Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>Open-Ear Sport</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Directional Sound</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 12 Jam</td></tr>
+                </table>
+                <p class="price">Rp 299.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h7.jpg" alt="Moondrop Space Travel">
+                <h3>Moondrop Space Travel</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Cyber Blue Edition</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>TWS Earphone</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>Anie Voice, Bass Control</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 4 Jam (Case 12j)</td></tr>
+                </table>
+                <p class="price">Rp 389.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+
+            <div class="product-card">
+                <img src="h8.jpg" alt="1More Sonoflow">
+                <h3>1More Sonoflow SE</h3>
+                <table class="spec-table">
+                    <tr><td class="spec-label">Warna</td><td>Ocean Blue</td></tr>
+                    <tr><td class="spec-label">Tipe</td><td>Over-Ear ANC</td></tr>
+                    <tr><td class="spec-label">Fitur</td><td>QuietMax ANC, Bass</td></tr>
+                    <tr><td class="spec-label">Baterai</td><td>Hingga 70 Jam</td></tr>
+                </table>
+                <p class="price">Rp 649.000</p>
+                <button class="buy-now">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Integrity DigiTech - Melani (24220085)</p>
+            <div class="copyright">Sistem Informasi - Universitas Royal Kisaran</div>
+        </div>
+    </footer>
+
+</body>
+</html>

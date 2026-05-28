@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile - Integrity Digitech</title>
+    <style>
+        body { font-family: 'Poppins', sans-serif; margin: 0; background-color: #f0f9ff; color: #333; }
+        header { background: white; padding: 15px 0; box-shadow: 0 2px 15px rgba(0,0,0,0.05); position: sticky; top: 0; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        .header-main { display: flex; justify-content: space-between; align-items: center; }
+        .logo a { font-size: 24px; font-weight: 900; text-decoration: none; color: #1a1a1a; }
+        .logo span { color: #0ea5e9; }
+        .nav-links { display: flex; list-style: none; gap: 20px; }
+        .nav-links a { text-decoration: none; color: #4b5563; font-weight: 600; }
+        
+        /* Desain Kartu Profil */
+        .profile-card { background: white; border-radius: 20px; margin-top: 50px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); display: flex; }
+        
+        .profile-sidebar { background: #0ea5e9; color: white; padding: 40px; text-align: center; width: 35%; }
+        
+        /* TEMPAT FOTO PROFIL */
+        .profile-img-container { 
+            width: 150px; 
+            height: 150px; 
+            background: white; 
+            border-radius: 50%; 
+            margin: 0 auto 20px; 
+            overflow: hidden; /* Biar foto yang kotak jadi bulat */
+            border: 5px solid rgba(255,255,255,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Biar foto tidak gepeng */
+        }
+        
+        .profile-main { padding: 40px; width: 65%; }
+        .info-group { margin-bottom: 20px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; }
+        .info-label { font-size: 12px; color: #94a3b8; text-transform: uppercase; font-weight: bold; }
+        .info-value { font-size: 16px; color: #1e293b; font-weight: 600; margin-top: 5px; }
+        
+        .badge { background: #e0f2fe; color: #0369a1; padding: 5px 15px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        
+        footer { background: #1e293b; color: white; text-align: center; padding: 30px 0; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-main">
+        <div class="logo"><a href="index.html">INTEGRITY <span>DIGITECH</span></a></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Store</a></li>
+                <li><a href="smartphone.html">Smartphone</a></li>
+                <li><a href="laptop.html">Laptop</a></li>
+                <li><a href="watch.html">Watch</a></li>
+                <li><a href="headphones.html">Headphones</a></li>
+                <li><a href="profile.html" style="color:#0ea5e9">Profile</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="container">
+    <div class="profile-card">
+        <div class="profile-sidebar">
+            <div class="profile-img-container">
+                <img src="IMG-20250213-WA0063.jpg" alt="Foto Melani">
+            </div>
+            <h3>Melani</h3>
+            <span class="badge">Founder & Student</span>
+            <p style="font-size: 13px; margin-top: 20px; opacity: 0.9;">
+                Universitas Royal Kisaran<br>
+                Sistem Informasi
+            </p>
+        </div>
+
+        <div class="profile-main">
+            <h2 style="margin-top: 0; color: #1e293b;">Data Diri</h2>
+            
+            <div class="info-group">
+                <div class="info-label">Nama Lengkap</div>
+                <div class="info-value">Melani</div>
+            </div>
+            
+            <div class="info-group">
+                <div class="info-label">NIM</div>
+                <div class="info-value">24220085</div>
+            </div>
+
+            <div class="info-group">
+                <div class="info-label">Program Studi</div>
+                <div class="info-value">Sistem Informasi</div>
+            </div>
+
+            <div class="info-group">
+                <div class="info-label">Email</div>
+                <div class="info-value">laniii0106@gmail.com</div>
+            </div>
+
+            <button style="background: #0ea5e9; color: white; border: none; padding: 12px 25px; border-radius: 10px; cursor: pointer; font-weight: bold; margin-top: 10px;">Simpan Perubahan</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Integrity Digitech - Melani (24220085)</p>
+</footer>
+
+</body>
+</html>

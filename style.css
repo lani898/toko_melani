@@ -1,0 +1,635 @@
+/* ==========================================
+   1. GENERAL SETUP & LAYOUT
+   ========================================== */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    background-color: #f9f9f9; 
+    color: #333; 
+    line-height: 1.6; 
+}
+
+.container { 
+    max-width: 1200px; 
+    margin-left: auto;  
+    margin-right: auto; 
+    padding: 0 20px;    
+}
+
+.section-padding { 
+    padding-top: 20px;    
+    padding-bottom: 10px; 
+}
+
+.section-title { 
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 0;        
+    text-align: left; 
+    margin-bottom: 30px;
+}
+
+/* ==========================================
+   2. TOP BAR (BARIS PALING ATAS)
+   ========================================== */
+.top-bar { 
+    background-color: #f0f9ff; 
+    border-bottom: 1px solid #e0f2fe;
+    padding: 10px 0;
+    font-size: 13px;
+}
+
+.top-bar .container { 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar span:first-child {
+    color: #0369a1;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.user-menu {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.user-menu a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.user-menu a:hover {
+    color: #0ea5e9; 
+}
+
+.cart-btn {
+    background-color: #0ea5e9;
+    color: white !important;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-weight: bold !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.cart-btn:hover {
+    background-color: #0284c7;
+    transform: translateY(-1px);
+}
+
+.cart-btn span {
+    background: white;
+    color: #0ea5e9;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-left: 5px;
+}
+
+/* ==========================================
+   3. HEADER AREA (LOGO & SEARCH SEJAJAR)
+   ========================================== */
+header { 
+    background: #fff; 
+    border-bottom: 1px solid #eee; 
+    padding: 20px 0 0; 
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* KUNCI UTAMA: Membuat logo dan search bar sejajar lurus di tengah */
+    padding: 10px 0;     /* Diperkecil sedikit biar area header kelihatan padat dan rapi */
+    margin-bottom: 20px;
+}
+
+   
+.logo { 
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;      
+    margin-left: 20px; /* Tambahkan ini: Menggeser logo ke kanan sebesar 20px */
+}
+
+.logo img {
+    height: 70px;        /* Tinggi pas untuk logo gambar baru kamu */
+    width: auto;         /* Agar gambar tidak gepeng */
+    display: block;   
+    transition: 0.3s; 
+}
+
+/* Sesuai instruksi dosen: Posisi mepet ke kanan, dan sekarang sudah dinaikkan */
+.search-bar { 
+    display: flex;
+    width: 35%; 
+    margin-left: auto;   /* Mendorong kotak otomatis ke ujung kanan */
+    margin-right: 0;    
+    margin-top: 0;       /* Menghapus margin atas agar kotak terangkat naik */
+    margin-bottom: 0;    
+}
+
+.search-bar input { 
+    flex: 1; 
+    padding: 10px 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px 0 0 5px; 
+    outline: none; 
+}
+
+.search-bar button { 
+    background: #1a1a1a; 
+    color: white; 
+    border: none; 
+    padding: 0 20px; 
+    border-radius: 0 5px 5px 0; 
+    cursor: pointer; 
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background: #008296;
+}
+
+/* ==========================================
+   4. NAVIGATION LINKS
+   ========================================== */
+nav { 
+    border-top: 1px solid #f5f5f5; 
+    padding: 15px 0; 
+}
+
+.nav-links { 
+    display: flex; 
+    justify-content: flex-start; 
+    list-style: none; 
+    gap: 50px; 
+    padding-left: 50px; 
+}
+    
+.nav-links a { 
+    text-decoration: none; 
+    color: #333; 
+    font-weight: bold; 
+    font-size: 15px; 
+    padding: 5px 10px; 
+    transition: 0.3s;
+}
+
+.nav-links a:hover { 
+    color: #008296; 
+}
+
+/* ==========================================
+   5. HERO BANNER
+   ========================================== */
+.hero-banner { 
+    background: #67a4f3; 
+    padding: 60px 0; 
+    overflow: hidden; 
+}
+
+.banner-content { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+.banner-text { 
+    flex: 1;
+    text-align: justify; 
+}
+
+.badge { 
+    background: #ff7675; 
+    color: white; 
+    padding: 5px 12px; 
+    border-radius: 20px; 
+    font-size: 12px; 
+}
+
+.banner-text h1 { 
+    font-size: 48px; 
+    margin: 15px 0; 
+    color: #f1f3f7; 
+}
+
+.btn-shop { 
+    background: #fff; 
+    border: 1px solid #004d40; 
+    padding: 12px 25px; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+
+.banner-image { 
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-image img {
+    max-width: 100%; 
+    height: auto;    
+    border-radius: 10px; 
+    margin-left: 70px; 
+}
+
+/* ==========================================
+   6. COLLECTIONS CATEGORIES
+   ========================================== */
+.category-grid { 
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px; 
+    margin-top: 10px; 
+}
+
+.cat-item { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff; 
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    height: auto; 
+}
+    
+.cat-item img {
+    width: 100%;
+    height: 150px;       
+    object-fit: contain;
+    margin-bottom: 10px; 
+}
+
+.cat-item span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 5px;
+}
+
+.cat-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================
+   7. PRODUCT CARDS (FEATURED PRODUCTS)
+   ========================================== */
+.product-grid { 
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    justify-content: center; 
+    width: 100%;
+}
+
+.product-card { 
+    background-color: #ffffff;
+    border-radius: 20px;    
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06); 
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: none;           
+}
+
+.product-img { 
+    height: 180px; 
+    background: #f5f5f5; 
+    border-radius: 8px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 40px; 
+    margin-bottom: 15px; 
+    width: 100%;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;         
+    object-fit: contain;   
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #008080; 
+    font-size: 18px; 
+    margin: 10px 0; 
+}
+
+.product-card button {
+    width: 100%;
+    padding: 10px;
+    border-radius: 25px;   
+    border: 1px solid #333;
+    background: transparent;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 15px;
+}
+
+.product-card button:hover {
+    background-color: #333;
+    color: white;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ==========================================
+   8. DAILY OFFER SECTION
+   ========================================== */
+.daily-offer-box { 
+    background: #fff; 
+    border-radius: 20px; 
+    padding: 40px; 
+    border: 1px solid #eee; 
+    margin-top: 40px; 
+    margin-bottom: 40px; 
+}
+
+.offer-container { 
+    display: flex; 
+    gap: 50px; 
+    align-items: center; 
+}
+
+.offer-img-side {
+    height: 400px;      
+    display: flex;
+    align-items: center; 
+    justify-content: center;
+    overflow: hidden;   
+    position: relative;
+    flex: 1;
+}
+
+.offer-img-side img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+    transform: translateY(-20px); 
+    display: block;
+}
+
+.discount-badge { 
+    position: absolute; 
+    top: 15px; 
+    left: 15px; 
+    background: #ff7675; 
+    color: white; 
+    padding: 10px; 
+    border-radius: 50%; 
+    font-weight: bold; 
+    z-index: 10;
+}
+
+.offer-details { 
+    flex: 1.5; 
+}
+
+.offer-price { 
+    font-size: 32px; 
+    font-weight: bold; 
+    color: #d63031; 
+}
+
+.old-price { 
+    font-size: 18px; 
+    color: #aaa; 
+    text-decoration: line-through; 
+    margin-left: 10px; 
+}
+
+.features {
+    margin-bottom: 20px; 
+}
+
+.features ul { 
+    margin: 15px 0; 
+    padding-left: 20px; 
+}
+
+.optional-products {
+    margin-bottom: 20px; 
+}
+
+.opt-btn { 
+    padding: 5px 15px; 
+    margin-right: 5px; 
+    cursor: pointer; 
+}
+
+.opt-select {
+    padding: 5px;
+}
+
+.buy-now { 
+    margin-top: 30px; 
+    background: #1a1a1a; 
+    color: white; 
+    border: none; 
+    padding: 15px 40px; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    width: 100%; 
+}
+
+/* ==========================================
+   9. HELP CENTER & CHAT TRIGGER
+   ========================================== */
+.help-center-section {
+    display: flex;
+    gap: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.newsletter-box {
+    flex: 1;
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.subscribe-group { 
+    display: flex; 
+    margin-top: 15px; 
+}
+
+.subscribe-group input { 
+    flex: 1; 
+    padding: 10px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px 0 0 5px; 
+}
+
+.subscribe-group button { 
+    padding: 10px 20px; 
+    background: #1a1a1a; 
+    color: white; 
+    border: none; 
+    border-radius: 0 5px 5px 0; 
+    cursor: pointer; 
+}
+
+.support-box {
+    flex: 1;
+    background: linear-gradient(135deg, #0891b2 0%, #155e75 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.btn-chat-trigger {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-chat-trigger:hover {
+    background: white;
+    color: #0891b2;
+}
+
+/* ==========================================
+   10. CHATBOT POPUP WINDOW
+   ========================================== */
+.chat-popup {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 300px;
+    height: 400px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    flex-direction: column;
+    z-index: 9999;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+.chat-header { 
+    background: #008296; 
+    color: white; 
+    padding: 15px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.chat-header button { 
+    background: none; 
+    border: none; 
+    color: white; 
+    font-size: 20px; 
+    cursor: pointer; 
+}
+
+.chat-body { 
+    flex: 1; 
+    padding: 15px; 
+    background: #f9f9f9; 
+    font-size: 14px; 
+}
+
+.chat-footer { 
+    padding: 10px; 
+    border-top: 1px solid #eee; 
+}
+
+.chat-footer input { 
+    width: 100%; 
+    padding: 8px; 
+    border: 1px solid #ddd; 
+    border-radius: 5px; 
+    outline: none; 
+}
+
+/* ==========================================
+   11. FOOTER (BIRU MUDA CERAH)
+   ========================================== */
+footer {
+    background-color: #e0f2fe !important; 
+    padding: 50px 0 !important;
+    margin-top: 40px !important;
+    border-top: 2px solid #bae6fd !important; 
+    display: block !important;
+}
+
+footer .container, 
+.footer-grid, 
+.footer-bottom {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+.footer-grid {
+    display: flex !important;
+    justify-content: space-between !important;
+    max-width: 1200px;
+    margin: 0 auto !important;
+    padding: 0 20px;
+}
+
+.footer-col h4 {
+    color: #0369a1 !important; 
+    margin-bottom: 15px;
+}
+
+.footer-col p, .footer-col ul li {
+    color: #0c4a6e !important; 
+    list-style: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #bae6fd !important;
+    margin-top: 30px;
+    padding-top: 20px;
+}

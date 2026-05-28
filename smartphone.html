@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koleksi Smartphone - Integrity DigiTech</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS Tambahan khusus halaman HP */
+        .detail-container { padding: 40px 0; }
+        .spec-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .spec-table td {
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+        .spec-label { font-weight: bold; width: 100px; color: #0ea5e9; }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #0ea5e9;
+            font-weight: bold;
+        }
+
+     /* --- FIX TOMBOL PERMANEN MELANI --- */
+.buy-now {
+    /* Warna Background & Tulisan */
+    background-color: #222222 !important; /* Warna hitam biar elegan seperti di foto kamu */
+    color: #ffffff !important;           /* PAKSA tulisan warna putih */
+    
+    /* Tampilan Utama */
+    display: block !important;           /* Paksa muncul sebagai kotak */
+    opacity: 1 !important;               /* PAKSA tidak transparan (langsung muncul) */
+    visibility: visible !important;      /* PAKSA tidak tersembunyi */
+    
+    /* Ukuran & Posisi */
+    width: 100% !important;
+    padding: 12px 0 !important;
+    margin-top: 15px !important;
+    border-radius: 25px !important;      /* Biar bentuknya lonjong bagus */
+    border: none !important;
+    
+    /* Font */
+    font-weight: bold !important;
+    font-size: 14px !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    transition: none !important;         /* Matikan efek transisi yang bikin lambat muncul */
+}
+
+/* Hilangkan semua efek 'hover' yang menyembunyikan teks */
+.buy-now:hover {
+    background-color: #444444 !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* --- DESAIN TOMBOL KEMBALI (BACK BUTTON) --- */
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    background-color: #f0f9ff; /* Biru sangat muda untuk background */
+    color: #0ea5e9;           /* Biru cerah untuk teks */
+    padding: 10px 20px;
+    border-radius: 50px;      /* Bentuk kapsul */
+    font-weight: bold;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border: 1px solid #0ea5e9;
+    margin-bottom: 30px;      /* Kasih jarak ke judul di bawahnya */
+}
+
+.back-btn span {
+    margin-right: 8px;        /* Jarak panah ke teks */
+    font-size: 18px;
+}
+
+/* Efek saat kursor menyentuh tombol */
+.back-btn:hover {
+    background-color: #0ea5e9; /* Berubah jadi biru penuh */
+    color: #ffffff;           /* Teks jadi putih */
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3); /* Efek cahaya biru */
+    transform: translateX(-5px); /* Sedikit geser ke kiri biar interaktif */
+}
+
+   /* --- CSS UNTUK TAMPILAN KONSISTEN --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f0f9ff;
+            color: #333;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo a {
+            font-size: 24px;
+            font-weight: 900;
+            text-decoration: none;
+            color: #1a1a1a;
+        }
+
+        .logo span {
+            color: #0ea5e9;
+            font-weight: 300;
+        }
+
+
+
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-main">
+        <div class="logo">
+            <a href="index.html">INTEGRITY <span>DIGITECH</span></a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Store</a></li>
+                <li><a href="smartphone.html">Smartphone</a></li>
+                <li><a href="laptop.html" class="active">Laptop</a></li>
+                <li><a href="watch.html">Watch</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+    <section class="detail-container">
+        <div class="container">
+            <a href="index.html" class="back-btn">← Kembali ke Store</a>
+            <h2 class="section-title">Collection Smartphone</h2>
+            
+            <div class="category-grid">
+                <div class="product-card">
+                    <img src="ip2.jpg" alt="Smartphone Premium">
+                    <h3>iPhone 15 Pro</h3>
+                    <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Blue Titanium</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.1" ProMotion 120Hz</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>A17 Pro (3nm)</td></tr>
+            <tr><td class="spec-label">Memori</td><td>8GB RAM | 256GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 18.249.000</p>
+    <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                <div class="product-card">
+                    <img src="ip1.jpg" alt="Smartphone Android">
+                   <h3>iPhone 15</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Pastel Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.1" Super Retina XDR</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>A16 Bionic</td></tr>
+            <tr><td class="spec-label">Memori</td><td>6GB RAM | 128GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 13.999.000</p>
+       <button type="button" class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="ip3.jpg" alt="Smartphone Android">
+                   <h3>iPhone 14 Plus</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Sky Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.7" Super Retina XDR</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>A15 Bionic</td></tr>
+            <tr><td class="spec-label">Memori</td><td>6GB RAM | 128GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 12.499.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="ip4.jpg" alt="Smartphone Android">
+                   <h3>iPhone 13</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Deep Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.1" Super Retina XDR</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>A15 Bionic</td></tr>
+            <tr><td class="spec-label">Memori</td><td>4GB RAM | 128GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 10.249.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="sam1.jpg" alt="Smartphone Android">
+                  <h3>Galaxy S24 Ultra</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Titanium Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.8" Dynamic AMOLED 2X</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>Snapdragon 8 Gen 3</td></tr>
+            <tr><td class="spec-label">Memori</td><td>12GB RAM | 512GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 21.999.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="sam2.jpg" alt="Smartphone Android">
+                   <h3>Galaxy S24</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Sapphire Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.2" Dynamic AMOLED 2X</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>Exynos 2400</td></tr>
+            <tr><td class="spec-label">Memori</td><td>8GB RAM | 256GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 13.249.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="sam3.jpg" alt="Smartphone Android">
+                  <h3>Galaxy A55 5G</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Awesome Iceblue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.6" Super AMOLED 120Hz</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>Exynos 1480</td></tr>
+            <tr><td class="spec-label">Memori</td><td>12GB RAM | 256GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 5.999.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+
+                 <div class="product-card">
+                    <img src="sam4.jpg" alt="Smartphone Android">
+                <h3>Galaxy A15 5G</h3>
+        <table class="spec-table">
+            <tr><td class="spec-label">Warna</td><td>Light Blue</td></tr>
+            <tr><td class="spec-label">Layar</td><td>6.5" Super AMOLED 90Hz</td></tr>
+            <tr><td class="spec-label">Chipset</td><td>Dimensity 6100+</td></tr>
+            <tr><td class="spec-label">Memori</td><td>8GB RAM | 128GB SSD</td></tr>
+        </table>
+        <p class="price">Rp 2.999.000</p>
+        <button class="buy-now">Beli Sekarang</button>
+    </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-bottom">
+            <p>Copyright 2026 - Integrity DigiTech | Melani (24220085)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
